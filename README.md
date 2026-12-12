@@ -1,8 +1,8 @@
 # Home SOC lab: Microsoft Sentinel honeypot
 
-This is a personal lab for Mosa Mofokeng. A Windows virtual machine in her own Azure subscription is exposed to the internet on Remote Desktop (TCP 3389) for a short, timed window. The Azure Monitor Agent sends two Windows Security events to a Log Analytics workspace through a data collection rule. Microsoft Sentinel is enabled on that workspace. Hunting queries, four scheduled analytics rules, and an attack map workbook are the detection work.
+This is a personal lab for Mosa Mofokeng. A Windows virtual machine in his own Azure subscription is exposed to the internet on Remote Desktop (TCP 3389) for a short, timed window. The Azure Monitor Agent sends two Windows Security events to a Log Analytics workspace through a data collection rule. Microsoft Sentinel is enabled on that workspace. Hunting queries, four scheduled analytics rules, and an attack map workbook are the detection work.
 
-The repository is the scaffold. It does not contain a finished run. Query results, incidents, costs, and screenshots are empty on purpose. Mosa fills those in from her own tenant after she follows [docs/lab-guide.md](docs/lab-guide.md).
+The repository is the scaffold. It does not contain a finished run. Query results, incidents, costs, and screenshots are empty on purpose. Mosa fills those in from his own tenant after he follows [docs/lab-guide.md](docs/lab-guide.md).
 
 This lab is the base for three later portfolio labs: a KQL detection library, Entra ID identity attack detection, and Sentinel automated incident response.
 
