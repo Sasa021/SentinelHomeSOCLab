@@ -1,6 +1,6 @@
 # Documented scheduled analytics rule for the home SOC lab.
 # Create it in the portal. This file is not deployed by itself.
-# Thresholds are starting points. Tune them from your own events and record the change.
+# Thresholds are starting points. Tune them from my own events and record the change.
 # ATT&CK: T1110 Brute Force, T1110.001 Password Guessing. Tactic: Credential Access.
 id: 7d1cec55-1523-4ddd-ba68-d9a6574c2350
 name: Lab many failed RDP logons from one public IP
@@ -8,7 +8,7 @@ description: |
   Alerts when one public IP produces many failed logons (Event ID 4625, logon type 3 or 10) against the lab VM.
   Logon type 3 is expected for failed RDP while Network Level Authentication stays on.
   The count of 20 in the query is a starter threshold, not a measured baseline.
-  On a host that is open to the internet this rule can be noisy. Group incidents by IP and raise the threshold after you see your own volume.
+  On a host that is open to the internet this rule can be noisy. Group incidents by IP and raise the threshold after I see my own volume.
 severity: Medium
 requiredDataConnectors:
   - connectorId: WindowsSecurityEvents

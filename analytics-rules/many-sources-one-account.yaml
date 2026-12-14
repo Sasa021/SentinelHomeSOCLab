@@ -7,7 +7,7 @@ id: c219376f-5c98-4e07-866f-54b3cafecba0
 name: Lab failed logons for one account from many public IPs
 description: |
   Alerts when one account on the lab VM receives failed logons (Event ID 4625, logon type 3 or 10) from at least 5 public IP addresses in the query window, with at least 20 failures.
-  Five sources and 20 failures are starter thresholds. Lower or raise them only from your own counts, and record the values you used.
+  Five sources and 20 failures are starter thresholds. Lower or raise them only from my own counts, and record the values I used.
   An empty result is valid.
 severity: Medium
 requiredDataConnectors:
