@@ -214,7 +214,7 @@ These three labs build on this one. All of them exist as repositories:
 
 ## About me
 
-Mosa Mofokeng, Cyber Security Analyst in Cape Town. I hold the ISC2 Certified in Cybersecurity (CC) and passed the Microsoft SC-200 Security Operations Analyst Associate exam through NEMISA, and I am constantly in pursuit of skills, knowledge, and opportunities.
+Mosa Mofokeng, Cyber Security Analyst in Cape Town. I hold the ISC2 Certified in Cybersecurity (CC) certification and a NEMISA Certificate of Completion for the Microsoft SC-200 Security Operations Analyst Associate course, and I am constantly in pursuit of skills, knowledge, and opportunities.
 
 * LinkedIn: [linkedin.com/in/mosa-m-159919264](https://www.linkedin.com/in/mosa-m-159919264)
 * GitHub: [github.com/Sasa021](https://github.com/Sasa021)
