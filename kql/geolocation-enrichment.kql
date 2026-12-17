@@ -1,7 +1,7 @@
 // Geolocation enrichment for public failed logons.
 // Run this from Microsoft Sentinel, Logs. Pick the law-home-soc-lab workspace.
-// Three approaches are below. Use Approach A unless you are practising watchlists.
-// None of these queries ship location data. They return rows only from your SecurityEvent table.
+// Three approaches are below. Use Approach A unless I am practising watchlists.
+// None of these queries ship location data. They return rows only from my SecurityEvent table.
 // IP geolocation is approximate. Do not treat a city result as a street address.
 // TimeGenerated is UTC.
 
@@ -9,7 +9,7 @@
 // Approach A. Built in lookup, geo_info_from_ip_address()
 // Documented for Microsoft Sentinel and Azure Monitor.
 // It uses the GeoLite2 city data that the KQL function already includes.
-// You do not upload a database and you do not pay a third party.
+// I do not upload a database and I do not pay a third party.
 // -----------------------------------------------------------------------------
 SecurityEvent
 | where TimeGenerated > ago(1d)
@@ -29,11 +29,11 @@ SecurityEvent
 
 // -----------------------------------------------------------------------------
 // Approach B. Sentinel watchlist, exact IP match.
-// Create the watchlist yourself. Steps are in docs/lab-guide.md.
+// Create the watchlist myself. Steps are in docs/lab-guide.md.
 // Alias: GeoIP
-// CSV header, saved only on your machine, not in git:
+// CSV header, saved only on my machine, not in git:
 // SearchKey,Country,City,Latitude,Longitude
-// SearchKey is one public IP per row, copied from your own query results.
+// SearchKey is one public IP per row, copied from my own query results.
 // Do not commit that CSV. .gitignore already ignores *.csv.
 // Uncomment this block and comment out Approach A when the watchlist exists.
 // An empty Country column means that IP is not on the watchlist yet.
@@ -52,14 +52,14 @@ SecurityEvent
 // -----------------------------------------------------------------------------
 // Approach C. ipv4_lookup for CIDR ranges.
 // The plugin is documented for Azure Data Explorer and Microsoft Fabric.
-// Sentinel Logs may accept it. If you get a syntax error, stay with Approach A or B.
-// Replace the documentation range below with CIDR rows you looked up yourself.
+// Sentinel Logs may accept it. If I get a syntax error, stay with Approach A or B.
+// Replace the documentation range below with CIDR rows I looked up myself.
 // 203.0.113.0/24 is TEST-NET-3 from RFC 5737. It is not a location feed and it will not match real scanners.
 // Do not point external_data at a downloaded GeoIP file in this lab.
 // -----------------------------------------------------------------------------
 // let Ranges = datatable(network:string, Note:string)
 // [
-//     "203.0.113.0/24", "TEST-NET-3 documentation range. Replace this row with ranges you looked up."
+//     "203.0.113.0/24", "TEST-NET-3 documentation range. Replace this row with ranges I looked up."
 // ];
 // SecurityEvent
 // | where TimeGenerated > ago(1d)

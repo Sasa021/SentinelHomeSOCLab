@@ -1,6 +1,6 @@
 // Failed logons grouped by source IP.
 // The threshold of 20 is a starting point for a short lab, not a tuned baseline.
-// Change it after you see how noisy your own VM is, and record the number you used.
+// Change it after I see how noisy my own VM is, and record the number I used.
 // An empty result is valid. Do not invent rows to fill a screenshot.
 SecurityEvent
 | where TimeGenerated > ago(1d)

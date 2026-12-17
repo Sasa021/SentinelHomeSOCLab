@@ -1,14 +1,14 @@
 # Documented scheduled analytics rule for the home SOC lab.
 # Create it in the portal. This file is not deployed by itself.
-# A match can be your own self test. Say so in the report.
+# A match can be my own self test. Say so in the report.
 # ATT&CK: T1078 Valid Accounts, T1078.003 Local Accounts, T1110 Brute Force.
 id: ec561cf8-be25-4d29-b29b-3d2e8f5cca7e
 name: Lab successful RDP logon after failed logons
 description: |
   Alerts when a public RDP logon succeeds (Event ID 4624, logon type 10) for an account that had failed logons (Event ID 4625) in the lookback window.
   The query period is 2 hours so a success can be compared with failures from the previous hour.
-  Treat an unknown success as a real logon to your VM. Close port 3389 and follow the response steps in the lab guide.
-  If the success is your self test, close the incident and write that in the report.
+  Treat an unknown success as a real logon to my VM. Close port 3389 and follow the response steps in the lab guide.
+  If the success is my self test, close the incident and write that in the report.
 severity: High
 requiredDataConnectors:
   - connectorId: WindowsSecurityEvents
